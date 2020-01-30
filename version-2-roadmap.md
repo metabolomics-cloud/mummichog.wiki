@@ -2,13 +2,19 @@ This repo is for the Python version, while the design and roadmap concerns the o
 R and Java versions will be in separate repositories.
 A server version is separate from the core package.
 
-## New in version 2
+## In version 2
 
+### Done
 * New data structures, using “Empirical compound” as intermediate concept 
 * Adducts and isotopes are computed based on chemical formula, and grouped by similar retention time
 * Redesigned data structure, better user data tracking and web-oriented 
 
-## Roadmap
+### Working now on
+* Update retention time grouping algorithm
+* Python 3 compatible
+* Improve navigation of output data, e.g. linking empirical compounds to user input features
+
+## Roadmap to version 3
 
 Mummichog is not intended for annotation, but for handling ambiguous and incomplete annotation in pathway/network analysis. The next version, a project funded by NIH metabolomics consortium, will have a clean separation to take annotation from other tools, e.g. CAMERA.
 
