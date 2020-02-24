@@ -8,10 +8,13 @@ A server version is separate from the core package.
 * New data structures, using “Empirical compound” as intermediate concept 
 * Adducts and isotopes are computed based on chemical formula, and grouped by similar retention time
 * Redesigned data structure, better user data tracking and web-oriented 
+* Updated retention time grouping 
+* Python 3 compatible since mummichog 2.3 
 
 ### Working now on
-* Update retention time grouping algorithm
-* Python 3 compatible
+
+* UI separation from core algorithms
+* More compatible with microservices
 * Improve navigation of output data, e.g. linking empirical compounds to user input features
 
 ## Roadmap to version 3
@@ -27,4 +30,6 @@ Mummichog is not intended for annotation, but for handling ambiguous and incompl
 * To establish a common format after annotation to input into core algorithms
 
 * Separating UI. No plotting functions in core module, but JSON is output to be used by visualization tools.
+
+* Update of core algorithms
 
