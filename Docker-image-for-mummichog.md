@@ -1,4 +1,4 @@
-## Get Docker Hub image of mummichog latest (2.4.4):
+**Get Docker Hub image of mummichog latest (2.4.4):**
  
 `docker pull shuzhao/mummichog`
 
@@ -49,5 +49,6 @@
 
 **Open the file result.html in your local web browser for summary report.**
 
-
+To exit the container: 
+   `root@1d16757e3924:/home# exit`
 
