@@ -1,3 +1,7 @@
+**Install Docker Engine if not done so**
+
+[https://docs.docker.com/engine/install/](https://docs.docker.com/engine/install/)
+
 **Get Docker Hub image of mummichog latest (2.4.4):**
  
 `docker pull shuzhao/mummichog`
